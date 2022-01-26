@@ -57,7 +57,7 @@ Attendees: William Tremblay, Georgia Pitic, Leon Zhang, Harrisson Tang, Alan Mat
 
 **Notes**
 * Meeting with TA on Friday, January 21st @ 12:25PM for Sprint 1
-* [Task Breakdown]()
+* [Task Breakdown](https://github.com/Its-Alann/groupD-soen341project2022/wiki/Task-Breakdown)
 
 **Action Items**
 1. Look into React, Apache
