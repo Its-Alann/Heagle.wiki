@@ -1,3 +1,3 @@
 # Welcome to the Group D Wiki
 
-[Team Meetings](https://www.example.com)
+[Team Meetings](https://github.com/Its-Alann/groupD-soen341project2022/wiki/Team-Meetings)
