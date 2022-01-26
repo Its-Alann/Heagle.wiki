@@ -57,17 +57,7 @@ Attendees: William Tremblay, Georgia Pitic, Leon Zhang, Harrisson Tang, Alan Mat
 
 **Notes**
 * Meeting with TA on Friday, January 21st @ 12:25PM for Sprint 1
-
-Task Breakdown
-|  | |
-| :--: | :--: |
-| Alan Matthew Vadlakunta | Inventory management, Hosting |
-| Georgia Pitic | Shopping cart |
-| William Tremblay | User registration |
-| Leon Zhang | Website UI |
-| Alice Chen | Payment method |
-| Harisson Tang | Website functionalities |
-| Emily Tang | Email services |
+* [Task Breakdown]()
 
 **Action Items**
 1. Look into React, Apache
