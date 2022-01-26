@@ -2,6 +2,8 @@
 
 These are the meeting that were held for Sprint 1.
 
+[19 January 2022]()
+
 ## 19 January 2022
 Time: 12:00 PM
 
