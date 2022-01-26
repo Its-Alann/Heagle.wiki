@@ -10,4 +10,4 @@ Find the task breakdown for each team member here
 | Leon Zhang | Website UI |
 | Alice Chen | Payment method |
 | Harisson Tang | Website functionalities |
-| Emily Dang | Email services |
+| Emily Dang | Email services, seller |
