@@ -191,7 +191,7 @@ Next meeting: Wednesday February 12th
 
 ***
 
-## 05 February 2022
+## 12 February 2022
 Time: 8:00 PM
 
 Place: Discord
