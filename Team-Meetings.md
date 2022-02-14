@@ -6,6 +6,11 @@ These are the meetings that were held for Sprint 1.
 - [26 January 2022](https://github.com/Its-Alann/groupD-soen341project2022/wiki/Team-Meetings#26-january-2022)
 - [29 January 2022](https://github.com/Its-Alann/groupD-soen341project2022/wiki/Team-Meetings#29-january-2022)
 
+These are the meetings that were held for Sprint 2.
+
+- [05 February 2022](https://github.com/Its-Alann/groupD-soen341project2022/wiki/Team-Meetings#05-february-2022)
+- [12 February 2022](https://github.com/Its-Alann/groupD-soen341project2022/wiki/Team-Meetings#12-february-2022)
+
 ***
 
 ## 19 January 2022
@@ -139,7 +144,7 @@ Attendees: William Tremblay, Georgia Pitic, Leon Zhang, Harrisson Tang, Alan Mat
 * Go through Sprint 1 submission to ensure all tasks are completed
 * Create cover page
 * Submitted Sprint 1 zip file
-* Set meetings: Saturday nights, week before submission (weekday
+* Set meetings: Saturday nights, week before submission (weekday)
 
 **Action Items**
 1. Look into splitting react files
@@ -148,4 +153,72 @@ Attendees: William Tremblay, Georgia Pitic, Leon Zhang, Harrisson Tang, Alan Mat
 
 **Next Week's Agenda**
 
-Next meeting: N/A
+Next meeting: 05 February 2022 / 8:00 PM / Discord
+
+***
+
+## 05 February 2022
+Time: 8:00 PM
+
+Place: Discord
+
+Attendees: William Tremblay, Georgia Pitic, Leon Zhang, Harrison Zhang, Alan Matthew Vadlakunta, Alice Chen
+
+**Agenda**
+
+**Last Meeting Follow-up**
+1. Check-in for last meeting’s tasks
+2. Presentation & Discussion on mock-ups of the website
+
+**Decisions**
+* Next meeting to start Sprint 2
+
+**Notes**
+* Presentation of website mock-ups (front page & item page)
+* Discussed about React and trying to fix issues with Github to be able to run React server
+* Install the react script module in order to get react app to run locally on your browser (npm install react-scripts--save)
+* Use Node.js and express for the back-end
+
+**Action Items**
+1. Adding user story points
+2. Re-write user stories in the right format
+3. Begin Sprint 2 tasks, finishing 2 user stories (browsing & managing profile features)
+4. Test to run React server
+
+**Next Week's Agenda**
+
+Next meeting: Wednesday February 12th
+
+***
+
+## 05 February 2022
+Time: 8:00 PM
+
+Place: Discord
+
+Attendees: Georgia Pitic, Leon Zhang, Harrison Zhang, Alan Matthew Vadlakunta, Emily Dang
+
+**Agenda**
+
+**Last Meeting Follow-up**
+1. Quick review of the task breakdowns
+2. Review of user stories for Sprint 2
+
+**Decisions**
+* We will match people from the “Managing Profile” user story to the “Browsing Products” user story so everyone can participate in both features. Since there are 4 people working on user story 2, match them each with the tasks that are worth 2 points in user story 1.
+
+**Notes**
+* We will have a more detailed meeting on Wednesday with everyone
+* Made sure everyone knew how to use GitHub and checked if everyone’s React Server was working
+* Can access hosted website link under “Environments” on GitHub
+
+**Action Items**
+1. Start coding User story 1 (browsing products)
+2. Start navbar and footer for pages
+3. Test React server
+4. Make sure branch is up to date on GitHub
+5. Keep an eye on PRs
+
+**Next Week's Agenda**
+
+Next meeting: Wednesday February 16th @ School after SOEN341 class
