@@ -1,4 +1,4 @@
-# Minutes Meeting - Sprint 1
+# Minutes Meeting
 
 These are the meetings that were held for Sprint 1.
 
