@@ -1,5 +1,11 @@
 # Sprint 1 Minutes Meeting
 
+These are the meetings that were held for Sprint 1.
+
+- [19 January 2022](https://github.com/Its-Alann/groupD-soen341project2022/wiki/Team-Meetings#19-january-2022)
+- [26 January 2022](https://github.com/Its-Alann/groupD-soen341project2022/wiki/Team-Meetings#26-january-2022)
+- [29 January 2022](https://github.com/Its-Alann/groupD-soen341project2022/wiki/Team-Meetings#29-january-2022)
+
 ## 19 January 2022
 Time: 12:00 PM
 
@@ -146,6 +152,11 @@ Next meeting: 05 February 2022 / 8:00 PM / Discord
 
 # Sprint 2 Minutes Meeting
 
+These are the meetings that were held for Sprint 2.
+
+- [05 February 2022](https://github.com/Its-Alann/groupD-soen341project2022/wiki/Team-Meetings#05-february-2022)
+- [12 February 2022](https://github.com/Its-Alann/groupD-soen341project2022/wiki/Team-Meetings#12-february-2022)
+
 ## 05 February 2022
 Time: 8:00 PM
 
@@ -211,16 +222,5 @@ Attendees: Georgia Pitic, Leon Zhang, Harrison Zhang, Alan Matthew Vadlakunta, E
 **Next Week's Agenda**
 
 Next meeting: Wednesday February 16th @ School after SOEN341 class
-
-These are the meetings that were held for Sprint 1.
-
-- [19 January 2022](https://github.com/Its-Alann/groupD-soen341project2022/wiki/Team-Meetings#19-january-2022)
-- [26 January 2022](https://github.com/Its-Alann/groupD-soen341project2022/wiki/Team-Meetings#26-january-2022)
-- [29 January 2022](https://github.com/Its-Alann/groupD-soen341project2022/wiki/Team-Meetings#29-january-2022)
-
-These are the meetings that were held for Sprint 2.
-
-- [05 February 2022](https://github.com/Its-Alann/groupD-soen341project2022/wiki/Team-Meetings#05-february-2022)
-- [12 February 2022](https://github.com/Its-Alann/groupD-soen341project2022/wiki/Team-Meetings#12-february-2022)
 
 ***
