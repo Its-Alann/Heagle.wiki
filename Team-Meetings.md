@@ -1,5 +1,7 @@
 # Minutes Meeting
 
+# Sprint 2 Minutes Meeting
+
 These are the meetings that were held for Sprint 1.
 
 - [19 January 2022](https://github.com/Its-Alann/groupD-soen341project2022/wiki/Team-Meetings#19-january-2022)
