@@ -260,6 +260,8 @@ Next meeting: Saturday February 19th
 These are the meetings that were held for Sprint 3.
 
 - [28 February 2022](https://github.com/Its-Alann/groupD-soen341project2022/wiki/Team-Meetings#28-february-2022)
+- [16 March 2022](https://github.com/Its-Alann/groupD-soen341project2022/wiki/Team-Meetings#16-march-2022)
+
 
 ## 28 February 2022
 Time: 8:00 PM
@@ -276,7 +278,7 @@ Attendees: William Tremblay, Leon Zhang, Harrison Zhang, Alan Matthew Vadlakunta
 
 **Decisions**
 * Updated the user stories
-* Assigned members to tasks
+* Check in on work that was completed
 
 **Notes**
 * [Sprint 3 Task Breakdown](https://github.com/Its-Alann/groupD-soen341project2022/wiki/Task-Breakdown)
@@ -284,6 +286,65 @@ Attendees: William Tremblay, Leon Zhang, Harrison Zhang, Alan Matthew Vadlakunta
    * Scrollbar not relative to the page
    * Navbar goes under the products
    * Home page refresh leads to loss of data (Product Card pages)
+* Add/Update User Stories and its tasks & points (Work on additional features, if a member has time)
+   * Profile Management
+   * Sellers Account
+* Assign Tasks for Sprint 3
+
+**Action Items**
+1. Aim to complete each assigned tasks by March 16th (for Sprint 3)
+
+**Next Week's Agenda**
+
+Next meeting: TBD
+
+**Last Meeting Follow-up**
+1. Check-in for last meeting’s tasks
+2. Demo the database
+
+**Decisions**
+* Updated the user stories
+* Check on task progress
+
+**Notes**
+* Website issues to fix
+   * Scrollbar not relative to the page
+   * Navbar goes under the products
+* Add/Update User Stories and its tasks & points (Work on additional features, if a member has time)
+   * Profile Management
+   * Sellers Account
+* Assign Tasks for Sprint 3
+
+**Action Items**
+1. Aim to complete each assigned tasks by March 16th (for Sprint 3)
+
+**Next Week's Agenda**
+
+Next meeting: TBD
+
+**
+
+## 16 March 2022
+Time: 10:30 PM
+
+Place: Discord
+
+Attendees: William Tremblay, Leon Zhang, Harrison Zhang, Alan Matthew Vadlakunta, Alice Chen, Georgia Pitic
+
+**Agenda**
+
+**Last Meeting Follow-up**
+1. Check-in for last meeting’s tasks
+2. Demo the database
+
+**Decisions**
+* Updated the user stories
+* Check on task progress
+
+**Notes**
+* Website issues to fix
+   * Scrollbar not relative to the page
+   * Navbar goes under the products
 * Add/Update User Stories and its tasks & points (Work on additional features, if a member has time)
    * Profile Management
    * Sellers Account
