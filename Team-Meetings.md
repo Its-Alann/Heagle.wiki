@@ -364,9 +364,10 @@ Next meeting: TBD
 
 These are the meetings that were held for Sprint 3.
 
-- [1st April 2022](https://github.com/Its-Alann/groupD-soen341project2022/wiki/Team-Meetings#1st-April-2022)
+- [01 April 2022](https://github.com/Its-Alann/groupD-soen341project2022/wiki/Team-Meetings#01-April-2022)
+- [06 April 2022](https://github.com/Its-Alann/groupD-soen341project2022/wiki/Team-Meetings#06-April-2022)
 
-## 1st April 2022
+## 01 April 2022
 Time: 8:00 PM
 
 Place: Discord
@@ -411,5 +412,36 @@ Attendees: William Tremblay, Harrisson Zhang, Alan Matthew Vadlakunta, Alice Che
 **Next Week's Agenda**
 
 Next meeting: TBD
+
+***
+
+## 06 April 2022
+Time: 8:00 PM
+
+Place: Discord
+
+Attendees: William Tremblay, Harrisson Zhang, Alan Matthew Vadlakunta, Alice Chen, Emily Dang, Georgia Pitic
+
+**Agenda**
+
+**Last Meeting Follow-up**
+1. Review of everyone’s work
+
+**Decisions**
+* Finalise Sprint 4
+* Fix the footer
+* Fix the blue background in the cart
+* Set due dates for the presentation
+
+**Notes**
+* N/A
+
+**Action Items**
+1. Complete tasks by April 12th
+2. Complete presentation and submit video by April 12 @11:59PM
+
+**Next Week's Agenda**
+
+Next meeting: N/A
 
 ***
