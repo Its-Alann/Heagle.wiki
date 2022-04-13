@@ -163,7 +163,7 @@ Time: 8:00 PM
 
 Place: Discord
 
-Attendees: William Tremblay, Georgia Pitic, Leon Zhang, Harrison Zhang, Alan Matthew Vadlakunta, Alice Chen
+Attendees: William Tremblay, Georgia Pitic, Leon Zhang, Harrisson Zhang, Alan Matthew Vadlakunta, Alice Chen
 
 **Agenda**
 
@@ -197,7 +197,7 @@ Time: 8:00 PM
 
 Place: Discord
 
-Attendees: Georgia Pitic, Leon Zhang, Harrison Zhang, Alan Matthew Vadlakunta, Emily Dang
+Attendees: Georgia Pitic, Leon Zhang, Harrisdon Zhang, Alan Matthew Vadlakunta, Emily Dang
 
 **Agenda**
 
@@ -231,7 +231,7 @@ Time: 1:00 PM
 
 Place: Discord
 
-Attendees: William Tremblay, Leon Zhang, Harrison Zhang, Alan Matthew Vadlakunta, Alice Chen, Emily Dang
+Attendees: William Tremblay, Leon Zhang, Harrisson Zhang, Alan Matthew Vadlakunta, Alice Chen, Emily Dang
 
 **Agenda**
 
@@ -268,7 +268,7 @@ Time: 8:00 PM
 
 Place: Discord
 
-Attendees: William Tremblay, Leon Zhang, Harrison Zhang, Alan Matthew Vadlakunta, Alice Chen, Georgia Pitic
+Attendees: William Tremblay, Leon Zhang, Harrisson Zhang, Alan Matthew Vadlakunta, Alice Chen, Georgia Pitic
 
 **Agenda**
 
@@ -329,7 +329,7 @@ Time: 10:30 PM
 
 Place: Discord
 
-Attendees: William Tremblay, Leon Zhang, Harrison Zhang, Alan Matthew Vadlakunta, Alice Chen, Georgia Pitic
+Attendees: William Tremblay, Leon Zhang, Harrisson Zhang, Alan Matthew Vadlakunta, Alice Chen, Georgia Pitic
 
 **Agenda**
 
@@ -352,6 +352,61 @@ Attendees: William Tremblay, Leon Zhang, Harrison Zhang, Alan Matthew Vadlakunta
 
 **Action Items**
 1. Aim to complete each assigned tasks by March 16th (for Sprint 3)
+
+**Next Week's Agenda**
+
+Next meeting: TBD
+
+***
+
+
+# Sprint 4 Minutes Meeting
+
+These are the meetings that were held for Sprint 3.
+
+- [1st April 2022](https://github.com/Its-Alann/groupD-soen341project2022/wiki/Team-Meetings#1st-April-2022)
+
+## 1st April 2022
+Time: 8:00 PM
+
+Place: Discord
+
+Attendees: William Tremblay, Harrisson Zhang, Alan Matthew Vadlakunta, Alice Chen
+
+**Agenda**
+
+**Last Meeting Follow-up**
+1. Check-in for last meeting’s tasks
+
+**Decisions**
+* Create a mockup layout for the shopping cart - To be completed by this Saturday, April 2nd
+* Implement the mockup layout for the shopping cart - To be completed by Sunday, April 3rd
+* Create a way to store items in shopping cart for users + Add to Cart Button (using LocalStorage) - To be completed by Tuesday, April 5th
+* Save shopping cart info for when user logs out - To be completed by Sunday, April 10th
+* Add, remove and reduce buttons for each item in the shopping cart - To be completed by Sunday, April 10th
+* Display total price of shopping cart at checkout - To be completed by Monday, April 11th
+* Button that brings user to the payment page + Payment page - To be completed by Tuesday, April 5th
+* Record video 
+  * For demo sections, record their screen to show demo
+  * Individual part - To be completed by April 11th 
+  * Alan - editing all videos together by April 12th
+* Assign Section from Presentation:
+  * Presentation slide: 43 sec/person
+  * Project purpose: Harrisson (one spot left)
+  * Overall architecture: Will (one spot left)
+  * Stories: Alice
+  * Lesson learned: (one spot left)
+  * Summary: Alan
+* Write text in google doc and to be reviewed by everyone 
+* Testing Framework: to be implemented with the React Framework
+* Automation Testing: completed already, done with Github
+
+**Notes**
+* Admin: Be able edit the user logins (add user/remove user) - Alan, Date to be completed: TBD
+
+**Action Items**
+1. Assigned tasks from Sprint should be completed according to their dates, as indicated in the Decision section
+2. Emily, Georgia and Leon to decide their section for the presentation
 
 **Next Week's Agenda**
 
